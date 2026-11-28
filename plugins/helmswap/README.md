@@ -21,7 +21,7 @@ Connect a coding or trading agent to [HelmSwap](https://helmswap.com)'s hosted M
 | Cursor | Add this repository as a plugin marketplace, or add `https://helmswap.com/mcp` as an MCP server |
 | Codex | `codex mcp add helmswap --url https://helmswap.com/mcp` |
 | Hermes Agent | `hermes plugins install helmswap` (once listed in the plugin catalog) |
-| OpenClaw | Install from ClawHub (once published), or add the MCP server URL |
+| OpenClaw | `openclaw plugins install helmswap --marketplace gambrelcolby63/helmswap-agent-plugins` (the package is a compatible Agent Plugins bundle), or add the MCP server URL |
 | Any MCP client | Streamable HTTP, `https://helmswap.com/mcp` |
 
 ## Safety
