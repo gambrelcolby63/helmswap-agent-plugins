@@ -1,0 +1,13 @@
+{
+  "name": "helmswap",
+  "owner": { "name": "Summit Private Credit LLC" },
+  "metadata": { "description": "HelmSwap plugins for coding and trading agents.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "helmswap",
+      "source": "./plugins/helmswap",
+      "version": "1.0.0",
+      "description": "Swap quotes and unsigned, non-custodial swap transactions from HelmSwap's hosted MCP server. The user signs in their own wallet."
+    }
+  ]
+}

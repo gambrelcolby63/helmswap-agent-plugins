@@ -1,0 +1,19 @@
+{
+  "name": "helmswap",
+  "owner": { "name": "Summit Private Credit LLC", "url": "https://helmswap.com" },
+  "metadata": { "description": "HelmSwap plugins for coding and trading agents.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "helmswap",
+      "source": "./plugins/helmswap",
+      "version": "1.0.0",
+      "description": "Swap quotes and unsigned, non-custodial swap transactions from HelmSwap's hosted MCP server on 9 chains. The user signs in their own wallet.",
+      "author": { "name": "Summit Private Credit LLC", "url": "https://helmswap.com" },
+      "homepage": "https://helmswap.com/developers",
+      "repository": "https://github.com/gambrelcolby63/helmswap-agent-plugins",
+      "license": "MIT",
+      "keywords": ["helmswap", "defi", "swap", "mcp", "non-custodial"],
+      "category": "defi"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "helmswap",
+  "version": "1.0.0",
+  "description": "Connects the agent to HelmSwap's hosted MCP server: swap quotes and unsigned, non-custodial swap transactions on Solana, Base, Ethereum, BNB Chain, Robinhood Chain, Ink, HyperEVM, Elysium and Arc. The user signs in their own wallet.",
+  "author": {
+    "name": "Summit Private Credit LLC",
+    "url": "https://helmswap.com"
+  },
+  "homepage": "https://helmswap.com/developers",
+  "repository": "https://github.com/gambrelcolby63/helmswap-agent-plugins",
+  "license": "MIT",
+  "keywords": ["helmswap", "defi", "swap", "dex", "mcp", "non-custodial", "solana", "base", "ethereum"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "helmswap": { "trust": "untrusted" }
+      }
+    }
+  }
+}
