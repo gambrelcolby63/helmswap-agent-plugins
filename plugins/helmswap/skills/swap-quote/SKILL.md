@@ -23,4 +23,5 @@ A quote is read-only. Nothing is signed or sent.
 - Exact-input only: `amountIn` is what the user sells.
 - Quotes expire in about 15 seconds. Re-quote before building if time has passed.
 - Tokenized stocks are not supported and some addresses are refused. Report the refusal; do not try another route to get around it.
+- For a token the user has not checked yet, offer a `get_helm_score` check first (see the `helm-score` skill). To find tokens, use `get_trending_tokens` (see the `trending-tokens` skill).
 - Never ask for a private key or seed phrase. A swap needs only the wallet address that will sign.
